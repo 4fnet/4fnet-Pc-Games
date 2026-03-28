@@ -8,6 +8,8 @@ This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/cd8101bf-5c76-4429-b63e-cc370ec4b3d4
 
+Check Out https://linktr.ee/4fnet
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
